@@ -1,6 +1,6 @@
 
 
-1. Add velocity function to SimpleAnnulusMaterialModel
+1. Add velocity function to SimpleAnnulusMaterialModel (PR #15)
 
 How to fix the tables:
    1.  Put value of Rho in the title of the table.
