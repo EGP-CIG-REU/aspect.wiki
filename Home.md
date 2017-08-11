@@ -14,3 +14,4 @@ How to fix the tables:
    Q2xQ1 compositional field to t = 2*pi
    Q2xQ1 particles random uniform to t = 2*pi
    direct runs to t = 2*pi
+   7. Send Harry the gnuplot script to generate plots of SolCx and SolKz from last summer.
